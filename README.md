@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Olá, me chamo Alexandre Garcia, tenho 22 anos e direto do sul de Minas Gerais. atualmente estagiando como desenvolvedor front-end, com o curso técnico em desenvolvimento de sistemas. Sou um grande entusiasta na área da tecnologia e atualmente conto com um projeto pessoal, estou falando do "[Planly](https://planly.space)", o objetivo é um sistema web de produtividade pessoal simples e intuitivo, também compartilho um pouco da minha jornada nas minhas redes:
+
 
 <p align="left">
     <a href="https://www.youtube.com/@Flashzeraxd?sub_confirmation=1">
